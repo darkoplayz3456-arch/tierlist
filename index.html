@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APMC Style 3D Tierlist</title>
+
+<!-- Three.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #05060a;
+  color: white;
+  overflow-x: hidden;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 50px;
+  background: linear-gradient(90deg,#00f5ff,#7b61ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.tier {
+  margin: 30px auto;
+  width: 92%;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+}
+
+.tier-title {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.cards {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 120px;
+  height: 150px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.1) rotateY(10deg);
+  box-shadow: 0 0 25px #00f5ff;
+}
+
+.card img {
+  width: 65px;
+  border-radius: 8px;
+}
+
+.name {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.tag {
+  font-size: 10px;
+  opacity: 0.7;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>ELITE TIERLIST</h1>
+
+<!-- S Tier -->
+
+<div class="tier">
+  <div class="tier-title">S Tier</div>
+  <div class="cards">
+    <div class="card">
+      <img src="https://mc-heads.net/avatar/Dream">
+      <div class="name">Dream</div>
+      <div class="tag">Java | PvP</div>
+    </div>
+    <div class="card">
+      <img src="https://mc-heads.net/avatar/Notch">
+      <div class="name">Not
